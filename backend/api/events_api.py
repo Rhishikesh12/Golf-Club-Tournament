@@ -30,7 +30,7 @@ def get_event(event_id: int, db: Session = Depends(get_db)):
     event = db.query(Event).filter(Event.id == event_id).first()
 
     if not event:
-        return {"error": "Event not found"}
+        return {"error": "Event not found!"}
 
     return {
         "id": event.id,
