@@ -106,7 +106,7 @@ def subscribe(
             "request": request,
             "data": page_data,
             "events": page_data["events"],
-            "newsletter_success": "Subscribed successfully!"
+            "newsletter_success": "Subscribe successfully!"
         }
     )
 
